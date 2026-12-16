@@ -1,0 +1,6 @@
+{
+  "name": "السيد صالح — معرض الأعمال الهندسية",
+  "description": "معرض أعمال برمجية بتصميم عصري داكن يستعرض مشاريع الويب، الذكاء الاصطناعي، والأدوات الهندسية في رابط موحد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
