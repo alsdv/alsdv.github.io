@@ -56,8 +56,8 @@ export const PROJECTS: Project[] = [
     rank: 1,
     category: 'ألعاب وتجارب 3D',
     techStack: ['Three.js', 'WebGL', 'JavaScript', 'HTML5', '3D Assets'],
-    liveUrl: 'https://ysshyshsyshssbisthbsbsh-gif.github.io/Chaos/',
-    githubUrl: 'https://github.com/ysshyshsyshssbisthbsbsh-gif/Chaos',
+    liveUrl: 'https://alsdv.github.io/Chaos/',
+    githubUrl: 'https://github.com/alsdv/Chaos',
     featured: true,
     previewImage: '/src/assets/images/chaos_operation_blackout_1797462261433.jpg',
     highlights: [
@@ -75,8 +75,8 @@ export const PROJECTS: Project[] = [
     rank: 2,
     category: 'تطبيقات ويب',
     techStack: ['React', 'TypeScript', 'Three.js', 'Tailwind CSS', 'Vite'],
-    liveUrl: 'https://ysshyshsyshssbisthbsbsh-gif.github.io/apartment-3d/',
-    githubUrl: 'https://github.com/ysshyshsyshssbisthbsbsh-gif/apartment-3d',
+    liveUrl: 'https://alsdv.github.io/apartment-3d/',
+    githubUrl: 'https://github.com/alsdv/apartment-3d',
     featured: false,
     previewImage: '/src/assets/images/arch_3d_showcase_1797462261169.jpg',
     highlights: [
@@ -93,8 +93,8 @@ export const PROJECTS: Project[] = [
     rank: 3,
     category: 'أدوات ومحاكاة',
     techStack: ['HTML5 Canvas', 'JavaScript', 'Physics Engine', 'CSS3'],
-    liveUrl: 'https://ysshyshsyshssbisthbsbsh-gif.github.io/physics-playground/',
-    githubUrl: 'https://github.com/ysshyshsyshssbisthbsbsh-gif/physics-playground',
+    liveUrl: 'https://alsdv.github.io/physics-playground/',
+    githubUrl: 'https://github.com/alsdv/physics-playground',
     featured: false,
     previewImage: '/src/assets/images/physics_light_playground_1797462261228.jpg',
     highlights: [
