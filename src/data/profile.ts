@@ -19,7 +19,7 @@ export const DEVELOPER_PROFILE = {
     {
       id: 'github',
       label: 'GitHub',
-      href: 'https://github.com',
+      href: 'https://github.com/alsdv',
       external: true,
     },
     {
